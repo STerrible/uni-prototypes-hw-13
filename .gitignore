@@ -1,0 +1,9 @@
+node_modules
+dist
+coverage
+lighthouse-report.html
+.jest-cache
+*.log
+*.err
+.env
+.DS_Store
